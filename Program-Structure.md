@@ -1,1 +1,1 @@
-![](https://github.com/Sairakshith99/Drive-Focus/blob/main/program%20structure.png)
+![](https://github.com/Sairakshith99/Drive-Focus/blob/main/Figure/program%20structure.png)
