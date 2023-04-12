@@ -4,12 +4,13 @@ Johanna Benedict
 
 Contribution:
 
-* > GitHub Management
-* > Code Documentation
-* > Function realization
-* > Testing and Debugging
-* > Revision Control
-* > Software Improvement
+> * GitHub Management
+> * Code Documentation
+> * Function realization
+> * Testing and Debugging
+> * Revision Control
+> * Software Improvement
+
 
 
 Sai Rakshith Arun Kumar
@@ -18,12 +19,14 @@ Sai Rakshith Arun Kumar
 
 Contribution:
 
-* > GitHub Management
-* > Code Documentation
-* > Function realization
-* > Project Documentation
-* > Track Bugs
-* > Unit Testing
+> * GitHub Management
+> * Code Documentation
+> * Function realization
+> * Project Documentation
+> * Track Bugs
+> * Unit Testing
+
+
 
 Lina Chen
 
@@ -31,12 +34,14 @@ Lina Chen
 
 Contribution:
 
-* > Code Documentation
-* > Function realization
-* > Code structure adjusting
-* > Debugging
-* > Project Documentation
-* > Social Media handler
+> * Code Documentation
+> * Function realization
+> * Code structure adjusting
+> * Debugging
+> * Project Documentation
+> * Social Media handler
+
+
 
 Yulin Xiao
 
@@ -44,9 +49,9 @@ Yulin Xiao
 
 Contribution:
 
-* > GitHub Management
-* > Track Bugs
-* > Debugging
-* > Code Documentation
-* > Project Documentation
-* > Unit Testing
+> * GitHub Management
+> * Track Bugs
+> * Debugging
+> * Code Documentation
+> * Project Documentation
+> * Unit Testing
