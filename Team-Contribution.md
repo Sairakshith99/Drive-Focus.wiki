@@ -1,4 +1,4 @@
-Johanna Benedict
+**Johanna Benedict**
 
 > Robotics and Artificial Intelligence
 
@@ -13,7 +13,7 @@ Contribution:
 
 
 
-Sai Rakshith Arun Kumar
+**Sai Rakshith Arun Kumar**
 
 > Robotics and Artificial Intelligence
 
@@ -28,7 +28,7 @@ Contribution:
 
 
 
-Lina Chen
+**Lina Chen**
 
 > Robotics and Artificial Intelligence
 
@@ -43,7 +43,7 @@ Contribution:
 
 
 
-Yulin Xiao
+**Yulin Xiao**
 
 > Robotics and Artificial Intelligence
 
