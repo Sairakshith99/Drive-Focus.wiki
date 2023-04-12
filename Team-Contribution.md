@@ -1,1 +1,52 @@
-11
+Johanna Benedict
+
+> Robotics and Artificial Intelligence
+
+Contribution:
+
+> GitHub Management
+> Code Documentation
+> Function realization
+> Testing and Debugging
+> Revision Control
+> Software Improvement
+
+
+Sai Rakshith Arun Kumar
+
+> Robotics and Artificial Intelligence
+
+Contribution:
+
+> GitHub Management
+> Code Documentation
+> Function realization
+> Project Documentation
+> Track Bugs
+> Unit Testing
+
+Lina Chen
+
+> Robotics and Artificial Intelligence
+
+Contribution:
+
+> Code Documentation
+> Function realization
+> Code structure adjusting
+> Debugging
+> Project Documentation
+> Social Media handler
+
+Yulin Xiao
+
+> Robotics and Artificial Intelligence
+
+Contribution:
+
+> GitHub Management
+> Track Bugs
+> Debugging
+> Code Documentation
+> Project Documentation
+> Unit Testing
