@@ -4,4 +4,4 @@
 
 # User Stories
 
-![image](https://user-images.githubusercontent.com/116390489/232031581-a2b72d1e-6db1-4910-b962-afb3adcd7195.png)
+![image](https://user-images.githubusercontent.com/116390489/232032276-c9a40848-a38b-48b8-a399-ae82fa272f78.png)
