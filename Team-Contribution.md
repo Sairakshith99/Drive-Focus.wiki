@@ -21,7 +21,7 @@ Contribution:
 
 > * GitHub Management
 > * Code Documentation
-> * Function realization
+> * System Engineering
 > * Project Documentation
 > * Track Bugs
 > * Software Improvement
