@@ -8,7 +8,7 @@ Contribution:
 > * Code Documentation
 > * Function realization
 > * Testing and Debugging
-> * Revision Control
+> * Code structure adjusting
 > * Software Improvement
 
 
