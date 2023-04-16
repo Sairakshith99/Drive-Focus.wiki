@@ -5,6 +5,7 @@
 <img src="https://github.com/Sairakshith99/Drive-Focus/blob/main/Figure/State-Diagram.png" width="750" height="850">
 
 ## UML
+<img src="https://github.com/Sairakshith99/Drive-Focus/blob/main/Figure/uml-diagram.png" width="750" height="850">
 
 ### Code explanation:
 * This system is a C++ program that implements a drowsiness detection system using facial landmarks. It uses Haar Cascade classifier to detect faces in the video stream, and a facial landmark detector to identify the eyes and mouth in the face.
