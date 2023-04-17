@@ -9,8 +9,7 @@ Contribution:
 > * Function realization
 > * Testing and Debugging
 > * Code structure adjusting
-> * Software Improvement
-
+> * Unit Testing
 
 
 **Sai Rakshith Arun Kumar**
@@ -54,4 +53,4 @@ Contribution:
 > * Debugging
 > * Code Documentation
 > * Project Documentation
-> * Unit Testing
+> * Software Improvement
