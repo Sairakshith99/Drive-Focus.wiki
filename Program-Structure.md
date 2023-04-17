@@ -19,7 +19,7 @@
 * checkDrowsiness method: This method checks the EAR of the face to determine if the user is drowsy. If the EAR falls below a threshold value, it activates the buzzer.
 * getEyeAspectRatio method: This method calculates the EAR of the eyes using the landmarks of the eye.
 * myThreadFunc method: This method controls the buzzer by turning it on or off depending on the value of the thread argument.
-* Local Best Fit (LBF) Model: This library is used to detect the face from the Haar-Cascade library. The LBF model is used to detect the eye and mouth wide ratio from the face  
+* Local Binary Features (LBF) Model: This library is used to detect the face from the Haar-Cascade library. The LBF model is used to detect the eye and mouth wide ratio from the face  
 
 After the face and landmark detection, the system calculates the eye aspect ratio (EAR) of both eyes using the six landmark points for each eye. If the EAR of both eyes falls below a certain threshold (0.36), it is considered that the person is drowsy, and a counter is incremented. If this counter exceeds 3, the buzzer is turned on to alert the person. Once the counter resets to 0, the buzzer is turned off.
 
