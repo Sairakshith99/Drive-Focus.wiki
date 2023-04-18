@@ -1,5 +1,5 @@
-Threads: The thread is a process by which the system executes code. A system can include only one thread or multiple threads. Multi-threading can execute different tasks at the same time. This prevents thread blocking and enhances efficiency. In this application, we used two threads, one for the image window and the other for the camera window. The analyzing and showing processes of each pose window are executed in their own thread. We also used mutex to avoid these two threads interplaying with each other.
+Threads: The thread can be described as a process by which system executes code. A system can have one thread or multiple threads. Multi-threading can execute different tasks at the same time. This prevents thread blocking and enhances efficiency. In the program, eye drowsiness detection and yawn detection are executed in their own threads. 
 
-Callback: The callback function will be called when a specific event or condition occurs. In the main code of this application, using the callback function to call the image_show and camera_show functions back.
+Callback: In the main code, using callback function to calculate the aspect ratio of eyes to check drowsiness.
 
-Processing time: The analysis of both images and webcam is in real-time without blocks. The processing time of each frame is approximately between 10-100ms, which is based on the image pixel and the image quality of the webcam.
+Processing time: The processing time image frames from the live video is approximately between 10-100ms, which can vary based on the quality of the pi cam.
